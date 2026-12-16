@@ -28,6 +28,8 @@ public class MainWindow extends JFrame {
         createMenuBar();
         createMainPanel();
         createKeyboardShortcuts();
+
+        updateSelectionButtons();
     }
 
     private void createMenuBar() {
@@ -37,7 +39,6 @@ public class MainWindow extends JFrame {
 
         JMenuItem exitItem = new JMenuItem("Exit");
         exitItem.addActionListener(e -> System.exit(0));
-
         fileMenu.add(exitItem);
 
         JMenu helpMenu = new JMenu("Help");
@@ -70,7 +71,6 @@ public class MainWindow extends JFrame {
         titleLabel.setFont(new Font("Arial", Font.BOLD, 24));
 
         JPanel topPanel = new JPanel(new BorderLayout(10, 10));
-
         topPanel.add(titleLabel, BorderLayout.NORTH);
 
         searchField = new JTextField(20);
@@ -108,6 +108,12 @@ public class MainWindow extends JFrame {
         );
 
         taskTable.setRowHeight(28);
+
+        taskTable.getSelectionModel().addListSelectionListener(e -> {
+            if (!e.getValueIsAdjusting()) {
+                updateSelectionButtons();
+            }
+        });
 
         JScrollPane scrollPane = new JScrollPane(taskTable);
 
@@ -160,6 +166,15 @@ public class MainWindow extends JFrame {
         mainPanel.add(buttonPanel, BorderLayout.SOUTH);
 
         add(mainPanel);
+    }
+
+    private void updateSelectionButtons() {
+        boolean taskSelected = taskTable != null
+            && taskTable.getSelectedRow() != -1;
+
+        editButton.setEnabled(taskSelected);
+        deleteButton.setEnabled(taskSelected);
+        completeButton.setEnabled(taskSelected);
     }
 
     private void createKeyboardShortcuts() {
