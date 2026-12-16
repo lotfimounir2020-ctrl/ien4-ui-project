@@ -1,30 +1,22 @@
-import javax.swing.*;
-import java.awt.*;
+
+import controller.TaskController;
+
+import javax.swing.SwingUtilities;
+import javax.swing.UIManager;
 
 public class Main {
 
     public static void main(String[] args) {
-
         SwingUtilities.invokeLater(() -> {
+            try {
+                UIManager.setLookAndFeel(
+                    UIManager.getSystemLookAndFeelClassName()
+                );
+            } catch (Exception e) {
+                System.out.println("Could not set system appearance.");
+            }
 
-            JFrame frame = new JFrame("Simple Task Manager");
-
-            frame.setSize(600, 400);
-            frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-            frame.setLocationRelativeTo(null);
-
-            JLabel title = new JLabel("My Daily Tasks");
-            title.setFont(new Font("Arial", Font.BOLD, 24));
-
-            JButton addButton = new JButton("Add Task");
-
-            JPanel panel = new JPanel();
-            panel.add(title);
-            panel.add(addButton);
-
-            frame.add(panel);
-
-            frame.setVisible(true);
+            new TaskController();
         });
     }
 }
