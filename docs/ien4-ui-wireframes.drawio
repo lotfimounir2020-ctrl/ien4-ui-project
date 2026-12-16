@@ -1,0 +1,187 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT" pages="4">
+  <diagram id="main-window" name="1 - Main Window">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="SIMPLE TASK MANAGER - MAIN WINDOW" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="30" width="650" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="File     Tasks     Statistics     Help" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="220" y="85" width="650" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="My Tasks" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="235" y="145" width="200" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="+ Add Task" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="735" y="140" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Search tasks..." style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=10;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="235" y="200" width="340" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Filter: All  v" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="595" y="200" width="150" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Task title" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;fontStyle=1;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="235" y="260" width="300" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Priority" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="535" y="260" width="130" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Status" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="665" y="260" width="190" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Complete Java homework" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="235" y="302" width="300" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="High" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="535" y="302" width="130" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="Pending" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="665" y="302" width="190" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="Study for exam" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="235" y="350" width="300" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="Medium" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="535" y="350" width="130" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="Completed" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="665" y="350" width="190" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="Buy groceries" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="235" y="398" width="300" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="Low" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="535" y="398" width="130" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="Pending" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="665" y="398" width="190" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="Edit" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="235" y="480" width="90" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="Delete" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="340" y="480" width="90" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="Mark Completed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="445" y="480" width="150" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="Total: 3 tasks                                      2 pending" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="220" y="550" width="650" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="Main screen: view, search, filter, add, edit, delete and complete tasks." style="text;html=1;align=center;fontSize=13;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="220" y="630" width="650" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="task-form" name="2 - Add Edit Task">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1100" pageHeight="850">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="ADD / EDIT TASK WINDOW" style="text;html=1;align=center;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="60" width="500" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Task title *" style="text;html=1;align=left;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="145" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Enter task title..." style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="300" y="180" width="500" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Description" style="text;html=1;align=left;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="245" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Enter description..." style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="300" y="280" width="500" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Priority" style="text;html=1;align=left;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="400" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Medium  v" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="300" y="435" width="220" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Due date" style="text;html=1;align=left;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="400" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="DD/MM/YYYY" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="560" y="435" width="240" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Cancel" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="535" width="110" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Save Task" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="535" width="150" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="Validation message appears next to the field when input is missing or invalid." style="text;html=1;align=center;fontSize=13;fontColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="270" y="620" width="560" height="35" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="statistics" name="3 - Statistics">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1100" pageHeight="850">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="TASK STATISTICS WINDOW" style="text;html=1;align=center;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="55" width="500" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Total tasks&#xa;10" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="155" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Completed&#xa;6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="155" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Pending&#xa;4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="295" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="High priority&#xa;2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="295" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Completion progress: 60%" style="text;html=1;align=center;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="445" width="450" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="300" y="490" width="450" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#82b366;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="300" y="490" width="270" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Back to Main Window" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="440" y="570" width="180" height="45" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="navigation" name="4 - Navigation Map">
+    <mxGraphModel dx="843" dy="768" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;fontStyle=1;" value="MAIN WINDOW&#xa;View / Search / Filter / Select task" vertex="1">
+          <mxGeometry height="90" width="360" x="370" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=15;fontStyle=1;" value="ADD / EDIT TASK&#xa;Create or update a task" vertex="1">
+          <mxGeometry height="90" width="300" x="150" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=15;fontStyle=1;" value="STATISTICS&#xa;View task progress" vertex="1">
+          <mxGeometry height="90" width="300" x="650" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="5" edge="1" parent="1" source="2" style="endArrow=block;html=1;rounded=0;" target="3" value="Add / Edit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6" edge="1" parent="1" source="2" style="endArrow=block;html=1;rounded=0;" target="4" value="Open Statistics">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7" edge="1" parent="1" source="3" style="endArrow=block;html=1;rounded=0;" target="2" value="Save / Cancel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8" edge="1" parent="1" source="4" style="endArrow=block;html=1;rounded=0;" target="2" value="Back">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
